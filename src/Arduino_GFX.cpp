@@ -1508,6 +1508,19 @@ void Arduino_GFX::draw3bitRGBBitmap(int16_t x, int16_t y,
   @param  h       Height of bitmap in pixels
 */
 /**************************************************************************/
+void Arduino_GFX::drawww(int16_t x, int16_t y, const uint16_t bitmap[], int16_t w, int16_t h)
+{
+	int32_t offset = 0;
+  startWrite();
+  for (int16_t j = 0; j < h; j++, y++)
+  {
+    for (int16_t i = 0; i < w; i++)
+    {
+      writePixel(x + i, y, bitmap[offset++]);
+    }
+  }
+  endWrite();
+}
 void Arduino_GFX::draw16bitRGBBitmap(int16_t x, int16_t y,
                                      const uint16_t bitmap[], int16_t w, int16_t h)
 {

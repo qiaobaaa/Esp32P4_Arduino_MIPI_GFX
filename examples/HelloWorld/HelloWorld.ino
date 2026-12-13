@@ -10,7 +10,7 @@
 */
 
 #ifndef CURRENT_SCREEN
-#define CURRENT_SCREEN SCREEN_28_1_DSI_NOTOUCH_A
+#define CURRENT_SCREEN SCREEN_8_DSI_TOUCH_B
 #endif
 
 #include <Arduino_GFX_Library.h>

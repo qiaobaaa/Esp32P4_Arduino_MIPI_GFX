@@ -200,6 +200,7 @@ public:
   // These MAY be overridden by the subclass to provide device-specific
   // optimized code.  Otherwise 'generic' versions are used.
   // It's good to implement those, even if using transaction API
+  void drawww(int16_t x, int16_t y, const uint16_t bitmap[], int16_t w, int16_t h);
   void writePixel(int16_t x, int16_t y, uint16_t color);
   void drawPixel(int16_t x, int16_t y, uint16_t color);
   void drawFastVLine(int16_t x, int16_t y, int16_t h, uint16_t color);
